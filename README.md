@@ -39,7 +39,7 @@ An end-to-end Android mobile application built with **Flutter & Dart** that moni
 
 ### 2. Clone & Install Dependencies
 ```bash
-git clone [https://github.com/YOUR-USERNAME/smart-driver-analytics-safety-system.git](https://github.com/YOUR-USERNAME/smart-driver-analytics-safety-system.git)
+git clone [https://github.com/shafiajunejo/smart-driver-analytics-safety-system.git](https://github.com/YOUR-USERNAME/smart-driver-analytics-safety-system.git)
 cd smart-driver-analytics-safety-system
 flutter pub get
 ```
